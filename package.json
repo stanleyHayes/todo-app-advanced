@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node init && NODE_=PRODUCTION node server",
-    "dev": "node init && nodemon server"
+    "start": "NODE_=PRODUCTION node server",
+    "dev": "nodemon server"
   },
   "keywords": [],
   "author": "",
